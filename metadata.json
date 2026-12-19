@@ -1,0 +1,6 @@
+{
+  "name": "Oneiria: Serpent of the Fracture",
+  "description": "Ultra-advanced first-person 3D Snake in infinite procedural dreamscape ecosystems with 60-second randomized physics, volumetric lighting, planar reflections, Free Fire-style tactical HUD controls, and an interactive Masterclass Prompt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
